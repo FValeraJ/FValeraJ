@@ -10,7 +10,7 @@ Estudio Ingeniería Financiera con concentración actuarial en el INTEC (graduac
 
 ## En qué estoy trabajando
 
-- **[banco-tesoreria](https://github.com/FValeraJ/banco-tesoreria)**: armé la curva del Tesoro de EE. UU. con los ~300 títulos del mercado, la validé contra la de la Reserva Federal y la comparé con la curva swap SOFR. Ahí encontré que el Tesoro rinde más que el swap a todos los plazos.
+- **[banco-tesoreria](https://github.com/FValeraJ/banco-tesoreria)**: armé la curva del Tesoro de EE. UU. con los ~300 títulos del mercado, la validé contra la de la Reserva Federal y la comparé con la curva swap SOFR. Con esas dos curvas pude ver, con datos propios, algo que la literatura ya documenta: hoy el Tesoro rinde más que el swap a todos los plazos.
 
 ## Proyectos con datos públicos
 
