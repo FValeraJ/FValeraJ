@@ -1,10 +1,10 @@
 # Freddy A. Valera Jiménez
 
-Analista de Riesgos en un puesto de bolsa de República Dominicana. Trabajo con renta fija, tasas y derivados, y me interesa el lado del negocio: cómo se fondea una institución, cuánto gana cada producto y cuánto vale cada cliente. Uso Python y SQL para pasar de los datos a una decisión.
+Me interesa el lado del negocio en finanzas: cómo se fondea una institución, cuánto gana cada producto y cuánto vale cada cliente. Hoy trabajo en riesgos en un puesto de bolsa de República Dominicana, con renta fija, tasas y derivados. Uso Python y SQL para pasar de los datos a una decisión.
 
 Estudio Ingeniería Financiera con concentración actuarial en el INTEC (graduación esperada: 2027).
 
-> **English:** Risk Analyst at a Dominican broker-dealer working with fixed income, rates and derivatives, with a focus on the business side: funding, product profitability and customer value. Python and SQL. Financial Engineering student at INTEC.
+> **English:** Interested in the business side of finance: funding, product profitability and customer value. Currently in risk at a Dominican broker-dealer, working with fixed income, rates and derivatives. Python and SQL. Financial Engineering student at INTEC.
 
 ---
 
