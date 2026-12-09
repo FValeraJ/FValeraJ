@@ -21,11 +21,6 @@ Cada uno nació de una pregunta de negocio:
 3. **[nota-capital-protegido](https://github.com/FValeraJ/nota-capital-protegido)**: diseño, valor justo y margen de una nota con capital protegido ligada al S&P 500.
 4. **[valor-cliente-corretaje](https://github.com/FValeraJ/valor-cliente-corretaje)**: ¿cuánto vale un cliente de corretaje? Economía unitaria de Schwab y Robinhood.
 
-## Proyectos anteriores
-
-- **[Uber Dashboard](https://github.com/FValeraJ/uber-dashboard)**: dashboard en Dash y Plotly para analizar reservas, cancelaciones y precios de viajes.
-- **[Olympic Swimming Analysis](https://github.com/FValeraJ/-Olympic-Swimming-Analysis-1912-2020-)**: análisis en Python y Power BI de los resultados olímpicos de natación entre 1912 y 2020.
-
 ## Herramientas
 
 Python (pandas, NumPy, SciPy, matplotlib) · SQL · Power BI · Excel y Power Query
