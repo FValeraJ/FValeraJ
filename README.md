@@ -17,7 +17,7 @@ Estudio Ingeniería Financiera con concentración actuarial en el INTEC (graduac
 Cada uno nació de una pregunta de negocio:
 
 1. **[beta-depositos](https://github.com/FValeraJ/beta-depositos)**: ¿cuánto de la subida de la Fed le llegó al ahorrista? Beta de depósitos y franquicia de depósitos en EE.UU., 2009–2026.
-2. **[cobertura-importador](https://github.com/FValeraJ/cobertura-importador)**: ¿le conviene cubrirse a un importador? Cinco estrategias de cobertura USD/DOP con 246 pagos reales.
+2. **[cobertura-importador](https://github.com/FValeraJ/cobertura-importador)**: ¿le conviene cubrirse a un importador? Cinco estrategias de cobertura USD/DOP para una importadora ficticia, con 246 pagos mensuales simulados a tasas históricas del Banco Central (2006–2026).
 3. **[nota-capital-protegido](https://github.com/FValeraJ/nota-capital-protegido)**: diseño, valor justo y margen de una nota con capital protegido ligada al S&P 500.
 4. **[valor-cliente-corretaje](https://github.com/FValeraJ/valor-cliente-corretaje)**: ¿cuánto vale un cliente de corretaje? Economía unitaria de Schwab y Robinhood.
 
